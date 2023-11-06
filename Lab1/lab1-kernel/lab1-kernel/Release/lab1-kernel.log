@@ -1,0 +1,10 @@
+﻿  kernel.cpp
+C:\Users\Georgul\Desktop\OS-4\Lab1\lab1-kernel\lab1-kernel\kernel.cpp(129,21): warning C4244: =: преобразование "unsigned short" в "unsigned char", возможна потеря данных
+C:\Users\Georgul\Desktop\OS-4\Lab1\lab1-kernel\lab1-kernel\kernel.cpp(254,17): warning C4101: state: неиспользованная локальная переменная
+C:\Users\Georgul\Desktop\OS-4\Lab1\lab1-kernel\lab1-kernel\kernel.cpp(382,6): warning C4101: check: неиспользованная локальная переменная
+C:\Users\Georgul\Desktop\OS-4\Lab1\lab1-kernel\lab1-kernel\kernel.cpp(512,6): warning C4101: check: неиспользованная локальная переменная
+C:\Users\Georgul\Desktop\OS-4\Lab1\lab1-kernel\lab1-kernel\kernel.cpp(562,15): warning C4305: *=: усечение из "int" в "char"
+C:\Users\Georgul\Desktop\OS-4\Lab1\lab1-kernel\lab1-kernel\kernel.cpp(563,14): warning C4305: *=: усечение из "int" в "char"
+C:\Users\Georgul\Desktop\OS-4\Lab1\lab1-kernel\lab1-kernel\kernel.cpp(564,14): warning C4305: *=: усечение из "int" в "char"
+LINK : error LNK2001: неразрешенный внешний символ _NtProcessStartup.
+C:\Users\Georgul\Desktop\OS-4\Lab1\lab1-kernel\Release\lab1-kernel.exe : fatal error LNK1120: неразрешенных внешних элементов: 1
