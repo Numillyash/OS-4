@@ -1,0 +1,7 @@
+﻿  tcpserver.cpp
+C:\Users\f7kso\source\repos\tcpserver\tcpserver\tcpserver.cpp(93,23): warning C4244: =: преобразование "u_short" в "char", возможна потеря данных
+C:\Users\f7kso\source\repos\tcpserver\tcpserver\tcpserver.cpp(102,23): warning C4244: =: преобразование "u_short" в "char", возможна потеря данных
+C:\Users\f7kso\source\repos\tcpserver\tcpserver\tcpserver.cpp(80,8): warning C4101: year_test: неиспользованная локальная переменная
+C:\Users\f7kso\source\repos\tcpserver\tcpserver\tcpserver.cpp(81,7): warning C4101: temp: неиспользованная локальная переменная
+C:\Users\f7kso\source\repos\tcpserver\tcpserver\tcpserver.cpp(144): warning C4715: send_info: значение возвращается не при всех путях выполнения
+  tcpserver.vcxproj -> C:\Users\f7kso\source\repos\tcpserver\Debug\tcpserver.exe
